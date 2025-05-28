@@ -1,3 +1,6 @@
+This page is a collection of information that can add some sparkle to your life with arts and culture.  
+문화예술을 통해 일상 생활에 작은 반짝임을 더해 보아요.
+
 ### [Google Arts&Culture](https://artsandculture.google.com/)
 > 🌐 Global / 세계  
 > 🔠 Multiple Languages / 여러 언어
