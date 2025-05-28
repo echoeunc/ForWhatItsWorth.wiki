@@ -1,5 +1,5 @@
 ```
-This is the page that provides information that might help you live in some countries.
+This page provides information that may help you live in certain countries.
 몇몇 나라 생활에 도움이 될 수 있는 생활 정보 페이지입니다.
 ```
 
