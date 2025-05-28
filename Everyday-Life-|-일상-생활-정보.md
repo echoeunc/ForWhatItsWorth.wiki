@@ -1,5 +1,5 @@
 
-[Arts&Culture / 문화예술]
+[[Arts&Culture / 문화예술|Arts&Culture---문화예술]]
 
 [Global Life / 여러 나라에 해당하는 생활 정보]
 
