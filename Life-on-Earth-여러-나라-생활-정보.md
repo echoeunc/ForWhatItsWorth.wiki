@@ -2,7 +2,17 @@
 This is the page that provides information that might help you live in some countries.
 몇몇 나라 생활에 도움이 될 수 있는 생활 정보 페이지입니다.
 ```
+
+### [Google Arts&Culture](https://artsandculture.google.com/)
+> 🏷️ Arts&Culture 문화예술  
+> 🌐 Global 세계  
+> 🔠 Multiple Languages 여러 언어
+
+* You can find artworks and interesting stories about art. Also, you can find museums and exhibitions near you.
+* 예술작품과 그에 관한 흥미로운 이야기들을 볼 수 있습니다. 또한, 주변에서 진행 중인 전시 또는 미술관/박물관도 찾을 수 있어요.
+
 ### [Too Good To Go](https://www.toogoodtogo.com/)
+> 🏷️ Food  
 > 🌐 Canada, U.S., Australia, UK, Austria, Belgium, Switzerland, the Netherlands  
 > 🔠 English, French, German, Italian, Flemish
 
@@ -10,6 +20,7 @@ This is the page that provides information that might help you live in some coun
 * Stores can save good food from going to waste, and you can save your money!
 
 ### [Flipp](https://flipp.com/)
+> 🏷️ Grocery  
 > 🌐 Canada, U.S.  
 > 🔠 English, French
 
@@ -17,14 +28,16 @@ This is the page that provides information that might help you live in some coun
 * You can check flyers in the app, too.
 
 ### [투룸매거진](https://www.2room.co/)
-> 🌐 Global / 세계  
+> 🏷️ 커리어,커뮤니티   
+> 🌐 세계  
 > 🔠 한국어
 
 * 해외 거주 한국인들의 일상과 커리어 이야기를 모은 투룸매거진과 해외에서 일하고 있는 여성 직장인들의 커리어 커뮤니티 사이트입니다.
 * 매거진은 앱을 다운받아야 하며, 커뮤니티는 정기적인 모집을 통해 운영됩니다.
 
 ### [워킹홀리데이 인포센터](https://whic.mofa.go.kr/whic/nation/info.jsp)
-> 🌐 Global / 세계  
+> 🏷️ 비자, 생활 정보  
+> 🌐 세계  
 > 🔠 한국어
 
 * 한국에서 워킹홀리데이 비자를 신청할 수 있는 나라들의 정보를 제공하는 외교부 사이트입니다.
