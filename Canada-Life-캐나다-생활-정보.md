@@ -1,6 +1,6 @@
 ```
 This page provides information that may help you live in Canada, usually in Vancouver.
-Housing and volunteer lists are ordered by alphabetical order, and Gemini helps me to summarize treats of each site.
+Housing and volunteer lists are ordered alphabetically, and Gemini helps me to summarize the traits of each site.
 캐나다, 주로 밴쿠버 생활에 도움이 될 수 있는 생활 정보 페이지입니다.
 ```
 > [!NOTE]
@@ -14,6 +14,12 @@ Housing and volunteer lists are ordered by alphabetical order, and Gemini helps 
 
 * You can check how accessible the location by foot, by car, by bike -- by searching your postal code or address.
 
+### [TRAC](https://tenants.bc.ca/)
+> 📍 British Columbia  
+> 🔠 English
+
+* TRAC(Tenants Resource & Advisory Centre) offers resources that can help you learn about tenants' rights and services that support tenants.
+
 ### [Address Change](https://www.addresschange.gov.bc.ca/)
 > 📍 British Columbia  
 > 🔠 English
@@ -21,7 +27,7 @@ Housing and volunteer lists are ordered by alphabetical order, and Gemini helps 
 * When you move, you can update your address for ICBC and MSP at one go.
 
 ### House Search sites
-> 📍 Canada(Some of the list offer other country or region but links are vancouver, you can change in the page.)   
+> 📍 Canada(Some of the list offer other countries or regions, but links are to Vancouver, you can change it in the page.)   
 > 🔠 English +  
 
 * [Craigslist](https://vancouver.craigslist.org/search/apa#search=2~gallery~0):  
@@ -29,11 +35,11 @@ It serves as a marketplace where a broad range of tenants look for homes. It all
 * [HouseSigma](https://housesigma.com/bc/vancouver-real-estate/map/):  
 It specializes in some states(BC, Ontario, Alberta) in Canada. It provides detailed property information and filters. The site also offers market statistics like median prices and new listings.
 * [Kijiji](https://www.kijiji.ca/b-apartments-condos/vancouver/c37l1700287):  
-It offers extensive rental listings, and offers a wide array of filters for specific needs. It features various types of properties, and listings may also include online applications, video chats, and virtual tours.
+It offers extensive rental listings and a wide array of filters for specific needs. It features various types of properties, and listings may also include online applications, video chats, and virtual tours.
 * [Live.rent](https://liv.rent/):  
-It offers verified lists of trusted landlords' properties. It also provides some resources including monthly rent reports.
+It offers verified lists of trusted landlords' properties. It also provides some resources, including monthly rent reports.
 * [PadMapper](https://www.padmapper.com/):  
-It allows users to easily search for apartments for rent across Canada and U.S., including in popular major cities and other locations.
+It allows users to easily search for apartments for rent across Canada and the U.S., including in popular major cities and other locations.
 * [REALTOR.ca](https://www.realtor.ca/):  
 It's a national real estate platform in Canada. It provides a search function for both residential and commercial listings from trusted REALTORS®.
 * [Rentals.ca](https://rentals.ca/):  
@@ -41,7 +47,7 @@ Rentals.ca offers a wide variety of rental options across Canada, and includes l
 * [RentFaster](https://www.rentfaster.ca/bc/vancouver/):  
 It offers a variety of property types. Key features include advanced search filters (community, bedrooms, bathrooms, price), a map view for listings, and a "Proximity Tab" to find rentals near landmarks like schools and hospitals.
 * [RentItFurnished](https://rentitfurnished.com/vancouver/listings):  
-It lists apartments, condos, and houses for rent specifically in Vancouver, Toronto, Ottwa, Montreal and New York. It also offers options for creating free listings and subscribing to email notifications for new properties, and provides tenant insurance.
+It lists apartments, condos, and houses for rent specifically in Vancouver, Toronto, Ottawa, Montreal, and New York. It also offers options for creating free listings and subscribing to email notifications for new properties, and provides tenant insurance.
 * [Zumper](https://www.zumper.com/):  
 It is a digital marketplace for renters and property managers, offering a comprehensive database of active rental listings across the U.S. and Canada. It provides over 1 million listings for long or short-term leases, and useful resources like rent trends, city guides, and an affordability calculator.
 
@@ -72,14 +78,14 @@ It is a digital marketplace for renters and property managers, offering a compre
 ### [VolunteerConnector.org](https://www.volunteerconnector.org/)
 > 📍 Canada  
 > 🔠 English
-* Volunteer Connector is a website designed for Browse volunteer opportunities. It allows users to filter opportunities by various causes and activities. Users can also search for opportunities based on location, radius, keywords, and time commitment. The website provides options to sort results by recommended, newest, proximity, and soonest upcoming opportunities, and it also supports organizations with login and sign-up features. It is a registered charity itself.
+* Volunteer Connector is a website designed for browsing volunteer opportunities. It allows users to filter opportunities by various causes and activities. Users can also search for opportunities based on location, radius, keywords, and time commitment. The website provides options to sort results by recommended, newest, proximity, and soonest upcoming opportunities, and it also supports organizations with login and sign-up features. It is a registered charity itself.
 
 
 ## Life&Experience
 ### [SUCCESS BCNSP](https://www.successbcnsp.com/events)
 > 📍 British Columbia  
 > 🔠 English
-* The events lists that provided by SUCCESS BSNSP, the NGO support BC newcomers. They provide various useful events including well managed English conversation group.
+* The events list provided by SUCCESS BSNSP, the NGO that supports BC newcomers. They provide various useful events, including a well-managed English conversation group.
 
 ### [Vancouver Community&cultural Centres](https://anc.ca.apm.activecommunities.com/vancouver/activity/search?onlineSiteId=0&activity_select_param=2&viewMode=list)
 > 📍 Vancouver  
@@ -89,7 +95,7 @@ It is a digital marketplace for renters and property managers, offering a compre
 ### [Vancouver.ca Parks, Gardens, Beaches](https://vancouver.ca/parks-recreation-culture/parks-gardens-and-beaches.aspx)
 > 📍 Vancouver  
 > 🔠 English
-* You can find the information about parks, gardens, beaches over Vancouver including where allowed to drink alcohol.
+* You can find the information about parks, gardens, and beaches in Vancouver, including where allowed to drink alcohol.
 
 
 ### [CBM Press](https://cbmpress.com/bbs/board.php?bo_table=vnews)
