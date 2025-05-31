@@ -87,6 +87,12 @@ It is a digital marketplace for renters and property managers, offering a compre
 > 🔠 English
 * The events list provided by SUCCESS BSNSP, the NGO that supports BC newcomers. They provide various useful events, including a well-managed English conversation group.
 
+### [New to BC](https://newtobc.ca/)
+> 📍 British Columbia   
+> 🔠 English 
+
+* They provide resources and programs that help newcomers in British Columbia.
+
 ### [Vancouver Community&cultural Centres](https://anc.ca.apm.activecommunities.com/vancouver/activity/search?onlineSiteId=0&activity_select_param=2&viewMode=list)
 > 📍 Vancouver  
 > 🔠 English
@@ -96,7 +102,6 @@ It is a digital marketplace for renters and property managers, offering a compre
 > 📍 Vancouver  
 > 🔠 English
 * You can find the information about parks, gardens, and beaches in Vancouver, including where allowed to drink alcohol.
-
 
 ### [CBM Press](https://cbmpress.com/bbs/board.php?bo_table=vnews)
 > 📍 벤쿠버, 캘거리, 토론토  
