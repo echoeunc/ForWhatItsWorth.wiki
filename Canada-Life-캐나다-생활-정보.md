@@ -1,0 +1,98 @@
+```
+This page provides information that may help you live in Canada, usually in Vancouver.
+Housing and volunteer lists are ordered by alphabetical order, and Gemini helps me to summarize treats of each site.
+캐나다, 주로 밴쿠버 생활에 도움이 될 수 있는 생활 정보 페이지입니다.
+```
+> [!NOTE]
+> Category: [[Housing|#housing]] | [[Volunteer|#volunteer]] | [[Life&Experience|#lifeexperience]]
+
+## Housing
+
+### [Walkscore](https://www.walkscore.com/)
+> 📍 Canada  
+> 🔠 English
+
+* You can check how accessible the location by foot, by car, by bike -- by searching your postal code or address.
+
+### [Address Change](https://www.addresschange.gov.bc.ca/)
+> 📍 British Columbia  
+> 🔠 English
+
+* When you move, you can update your address for ICBC and MSP at one go.
+
+### House Search sites
+> 📍 Canada(Some of the list offer other country or region but links are vancouver, you can change in the page.)   
+> 🔠 English +  
+
+* [Craigslist](https://vancouver.craigslist.org/search/apa#search=2~gallery~0):  
+It serves as a marketplace where a broad range of tenants look for homes. It allows direct communication with listers and offers filters for various rental types. Users should be cautious of scams and verify listings in person.
+* [HouseSigma](https://housesigma.com/bc/vancouver-real-estate/map/):  
+It specializes in some states(BC, Ontario, Alberta) in Canada. It provides detailed property information and filters. The site also offers market statistics like median prices and new listings.
+* [Kijiji](https://www.kijiji.ca/b-apartments-condos/vancouver/c37l1700287):  
+It offers extensive rental listings, and offers a wide array of filters for specific needs. It features various types of properties, and listings may also include online applications, video chats, and virtual tours.
+* [Live.rent](https://liv.rent/):  
+It offers verified lists of trusted landlords' properties. It also provides some resources including monthly rent reports.
+* [PadMapper](https://www.padmapper.com/):  
+It allows users to easily search for apartments for rent across Canada and U.S., including in popular major cities and other locations.
+* [REALTOR.ca](https://www.realtor.ca/):  
+It's a national real estate platform in Canada. It provides a search function for both residential and commercial listings from trusted REALTORS®.
+* [Rentals.ca](https://rentals.ca/):  
+Rentals.ca offers a wide variety of rental options across Canada, and includes listings for rooms for rent and short-term rentals.
+* [RentFaster](https://www.rentfaster.ca/bc/vancouver/):  
+It offers a variety of property types. Key features include advanced search filters (community, bedrooms, bathrooms, price), a map view for listings, and a "Proximity Tab" to find rentals near landmarks like schools and hospitals.
+* [RentItFurnished](https://rentitfurnished.com/vancouver/listings):  
+It lists apartments, condos, and houses for rent specifically in Vancouver, Toronto, Ottwa, Montreal and New York. It also offers options for creating free listings and subscribing to email notifications for new properties, and provides tenant insurance.
+* [Zumper](https://www.zumper.com/):  
+It is a digital marketplace for renters and property managers, offering a comprehensive database of active rental listings across the U.S. and Canada. It provides over 1 million listings for long or short-term leases, and useful resources like rent trends, city guides, and an affordability calculator.
+
+
+## Volunteer
+
+### [BC.211.ca](https://bc.211.ca/)
+> 📍 British Columbia  
+> 🔠 Multiple languages
+* 211 British Columbia, provided by United Way BC, is a crucial resource for connecting people with assistance for a wide range of life challenges. It offers free, confidential, 24/7 help via call, chat, text, and email. Its key features include a comprehensive searchable database of resources categorized by topic (e.g., Addiction, Children and Families, Counselling) and subtopic. It also provides information for service providers on how to list their organization and access marketing materials, and offers resources in multiple languages.
+
+### [CharityVillage.com](https://charityvillage.com/search/#results/665fa151bcd7eaf02b765245?kw=&page_num=1)
+> 📍 Canada  
+> 🔠 English
+* CharityVillage is a comprehensive resource website for individuals and organizations involved in Canada's nonprofit sector. Established in 1995, it serves as a central hub for nonprofit news, how-to articles, training, funding sources, and job, volunteer, and event listings. It also offers e-learning courses on topics like fundraising, nonprofit management, and volunteer management. CharityVillage focuses on providing free resources to help nonprofit staff and volunteers build skills and connect within the sector, and it's also a significant job board for the Canadian nonprofit and charity sectors.
+
+### [GoVolunteer.ca](https://govolunteer.ca/)
+> 📍 British Columbia  
+> 🔠 English
+
+* GoVolunteer is a platform specifically designed to connect volunteers with nonprofit and charitable organizations across British Columbia, Canada. Its key features include geocoded maps that allow volunteers to search for opportunities in their specific neighborhood, aiming to make it easier for individuals to find local ways to contribute.
+
+### [Vancouver.ca](https://vancouver.ca/people-programs/volunteering.aspx)
+> 📍 Vancouver  
+> 🔠 English
+* This section of the City of Vancouver's official website provides information on various volunteering opportunities directly with the City and the Park Board. It highlights programs such as "Snow Angels" (helping seniors with sidewalk clearing) and the "Green Streets Program" (beautifying traffic areas). The purpose is to connect residents with volunteer opportunities that align with their interests and skills, enabling them to contribute to their local community and gain new experiences.
+
+### [VolunteerConnector.org](https://www.volunteerconnector.org/)
+> 📍 Canada  
+> 🔠 English
+* Volunteer Connector is a website designed for Browse volunteer opportunities. It allows users to filter opportunities by various causes and activities. Users can also search for opportunities based on location, radius, keywords, and time commitment. The website provides options to sort results by recommended, newest, proximity, and soonest upcoming opportunities, and it also supports organizations with login and sign-up features. It is a registered charity itself.
+
+
+## Life&Experience
+### [SUCCESS BCNSP](https://www.successbcnsp.com/events)
+> 📍 British Columbia  
+> 🔠 English
+* The events lists that provided by SUCCESS BSNSP, the NGO support BC newcomers. They provide various useful events including well managed English conversation group.
+
+### [Vancouver Community&cultural Centres](https://anc.ca.apm.activecommunities.com/vancouver/activity/search?onlineSiteId=0&activity_select_param=2&viewMode=list)
+> 📍 Vancouver  
+> 🔠 English
+* You can find activities, classes that are offered by community centres in Vancouver.
+
+### [Vancouver.ca Parks, Gardens, Beaches](https://vancouver.ca/parks-recreation-culture/parks-gardens-and-beaches.aspx)
+> 📍 Vancouver  
+> 🔠 English
+* You can find the information about parks, gardens, beaches over Vancouver including where allowed to drink alcohol.
+
+
+### [CBM Press](https://cbmpress.com/bbs/board.php?bo_table=vnews)
+> 📍 벤쿠버, 캘거리, 토론토  
+> 🔠 한국어
+* 벤쿠버, 캘거리, 토론토 소식을 전해주는 한국어 매거진. 주요 행사나 세금, 비자 등 생활 정보 등 다양한 뉴스를 볼 수 있어요.
