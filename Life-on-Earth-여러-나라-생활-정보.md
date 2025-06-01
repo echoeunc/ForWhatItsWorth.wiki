@@ -9,7 +9,7 @@ This page provides information that may help you live in certain countries.
 ## Arts&Culture
 
 ### [Google Arts&Culture](https://artsandculture.google.com/)
-> 🌐 Global 세계  
+> 🌐 Worldwide 세계  
 > 🔠 Multiple Languages 여러 언어
 
 * You can find artworks and interesting stories about art. Also, you can find museums and exhibitions near you.
@@ -42,14 +42,14 @@ This page provides information that may help you live in certain countries.
 ## Networking&Community 네트워킹, 커뮤니티
 
 ### [MeetUp](https://www.meetup.com/)
-> 🌐 Global 세계  
+> 🌐 Worldwide 세계  
 > 🔠 Several Language 여러 언어
 
 * You can find various events and networking opportunities around the world and online.  
 * 세계 곳곳에서 펼쳐지는 다양한 이벤트와 네트워킹 기회를 찾을 수 있어요.
 
 ### [Luma](https://lu.ma/discover)
-> 🌐 Global 세계  
+> 🌐 Worldwide 세계  
 > 🔠 Several Language 여러 언어
 
 * You can find various events and networking opportunities around the world and online.  
@@ -69,6 +69,12 @@ This page provides information that may help you live in certain countries.
 * 매거진은 앱을 다운받아야 하며, 커뮤니티는 정기적인 모집을 통해 운영됩니다.
 
 ## Life&Experience
+
+### [Flush](https://www.jrustonapps.com/apps/flush-toilet-finder)
+> 🌐 Worldwide  
+> 🔠 English
+
+* You can find public toilets near you. It also offers accessibility information about toilets.
 
 ### [워킹홀리데이 인포센터](https://whic.mofa.go.kr/whic/nation/info.jsp)
 > 🌐 세계  
