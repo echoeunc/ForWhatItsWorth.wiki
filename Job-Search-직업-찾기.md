@@ -2,6 +2,7 @@ I know, LinkedIn is the most prominent and useful platform for job searching, es
 That said, while job hunting in Canada, I came across several other useful platforms recommended by others, so I wanted to share them here.  
 물론, 특히 테크 쪽에서는 링크드인이 가장 메인 플랫폼이고 저 또한 가장 자주 사용하고 있지만, 제가 캐나다에서 구직하면서 추천 받은 플랫폼들을 정리해 보았습니다.
 
+---
 
 ### [Indeed](https://ca.indeed.com/)
 > 📍 Canada(It offers several countries, but my link is to Canadian job search)  
