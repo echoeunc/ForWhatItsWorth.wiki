@@ -1,5 +1,5 @@
 This section includes websites that can support your job search and career development. The list is mainly Canadian.  
-잡 헌팅과 커리어에 도움이 될 만한 사이트들을 모았습니다. 다소 캐나다 중심이긴 하지만, 한국어 사이트도 하나 있어요...  
+잡 헌팅과 커리어에 도움이 될 만한 사이트들을 모았습니다. 다소 캐나다 중심이긴 하지만, 한국어 사이트도 두 개 있어요...  
 
 ---
 > **Category: [Resume&Cover Letter&Interview](#resumecover-letterinterview) | [Career Resources](#career-resources) | [Employment Support](#employment-support) | [Wages](#wages)**
@@ -40,6 +40,13 @@ This section includes websites that can support your job search and career devel
 > 🔠 한국어 
 
 * 커리어 관련 아티클을 제공하고 커리어 관리를 지원하는 플랫폼입니다.
+
+### [비사이드 스킬트렌드](https://bside.best/skilltrends/)
+> 📍 한국  
+> 🏷️ IT  
+> 🔠 한국어 
+
+* IT 회사 주요 직군 채용 공고를 분석해 채용 동향과 주로 요구되는 역량 및 경험 등의 정보를 제공해주는 사이트입니다.
 
 
 ## Employment Support
