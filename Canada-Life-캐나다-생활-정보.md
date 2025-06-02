@@ -3,7 +3,7 @@ Housing and volunteer lists are ordered alphabetically, and Gemini helps me to s
 캐나다, 주로 밴쿠버 생활에 도움이 될 수 있는 생활 정보 페이지입니다.  
 
 ---
-> #### Category: [[Food&Grocery|]] | [[Housing|#housing]] | [[Volunteer|#volunteer]] | [[Life&Experience|#lifeexperience]]
+> **Category: [[Food&Grocery|]] | [[Housing|#housing]] | [[Volunteer|#volunteer]] | [[Life&Experience|#lifeexperience]]**
 ---
 
 ## Food&Grocery
