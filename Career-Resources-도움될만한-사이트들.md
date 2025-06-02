@@ -1,8 +1,9 @@
 This page includes some reference or support sites that can help your job hunt and career.  
 잡 헌팅과 커리어에 도움이 될만한 사이트들을 모았습니다. 여기도 다소 캐나다에 치중되어 있지만 한국어 사이트도 하나 있어요..
 
-> [!NOTE]
-> Category: [[Resume&Cover Letter&Interview|#resumecover-letterinterview]] | [[Career Resources|#career-resources]] | [[Employment Support|#employment-support]] | [[Wages|#wages]]
+---
+> **Category: [[Resume&Cover Letter&Interview|#resumecover-letterinterview]] | [[Career Resources|#career-resources]] | [[Employment Support|#employment-support]] | [[Wages|#wages]]**
+---
 
 ## Resume&Cover Letter&Interview
 ### [LiveCareer](https://www.livecareer.com/resources/careers)
