@@ -2,7 +2,7 @@ This section includes websites that can support your job search and career devel
 잡 헌팅과 커리어에 도움이 될 만한 사이트들을 모았습니다. 다소 캐나다 중심이긴 하지만, 한국어 사이트도 하나 있어요...  
 
 ---
-> **Category: [[Resume&Cover Letter&Interview|#resumecover-letterinterview]] | [[Career Resources|#career-resources]] | [[Employment Support|#employment-support]] | [[Wages|#wages]]**
+> **Category: [Resume&Cover Letter&Interview](#resumecover-letterinterview) | [Career Resources](#career-resources) | [Employment Support](#employment-support) | [Wages](#wages)**
 ---
 
 ## Resume&Cover Letter&Interview
