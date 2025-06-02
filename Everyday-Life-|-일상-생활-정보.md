@@ -14,7 +14,7 @@ but if you’d prefer to browse by category, please refer to the list below the 
 > ### [[한국 생활 정보 Korea Life]]
 
 ---
-> **Category: [[Arts&Culture|#artsculture]] | [[Food&Grocery|#foodgrocery]] | [[Finance|#finance]] | [[Housing|#housing]] | [[Life&Experience|#lifeexperience]] | [[Networking&Community|#networkingcommunity]] | [[Volunteer|#volunteer]]**
+> **Category: [Arts&Culture](#artsculture) | [Food&Grocery](#foodgrocery) | [Finance](#finance) | [Housing](#housing) | [Life&Experience](#lifeexperience) | [Networking&Community](#networkingcommunity) | [Volunteer](#volunteer)**
 ---
 
 > #### Arts&Culture
