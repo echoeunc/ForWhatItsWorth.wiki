@@ -10,4 +10,4 @@ I really like and often use these sites, but on this page, I’d like to introdu
 
 > ### [[IT]]
 
-> ### [[Statistics&Finance 통계&금융]]
+> ### [[통계&금융]]
