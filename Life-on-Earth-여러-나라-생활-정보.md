@@ -1,4 +1,4 @@
-This page provides information that may help you live in certain countries.
+This page provides helpful information for living in various countries.  
 몇몇 나라 생활에 도움이 될 수 있는 생활 정보 페이지입니다.
 
 ---
@@ -11,7 +11,8 @@ This page provides information that may help you live in certain countries.
 > 🌐 Worldwide 세계  
 > 🔠 Multiple Languages 여러 언어
 
-* You can find artworks and interesting stories about art. Also, you can find museums and exhibitions near you.
+* Discover artworks, cultural stories, and exhibits from around the world.  
+* You can also explore museums and exhibitions near you.
 * 예술작품과 그에 관한 흥미로운 이야기들을 볼 수 있습니다. 또한, 주변에서 진행 중인 전시 또는 미술관/박물관도 찾을 수 있어요.
 
 ## Food&Grocery
@@ -20,15 +21,16 @@ This page provides information that may help you live in certain countries.
 > 🌐 Canada, U.S., Australia, UK, Austria, Belgium, Switzerland, the Netherlands  
 > 🔠 English, French, German, Italian, Flemish
 
-* You can buy some food from a local store at a very low price!
-* Stores can save good food from going to waste, and you can save your money!
+* Buy surplus food from local stores at a very low price!  
+* This app helps prevent food waste, and helps you save money as well.
 
 ### [Flipp](https://flipp.com/)
 > 🌐 Canada, U.S.  
 > 🔠 English, French
 
-* You can compare the prices of groceries in stores near you. 
-* You can check flyers in the app, too.
+* Compare grocery prices at stores near you.
+* You can also view digital flyers directly in the app.
+
 
 ## Finance
 
@@ -36,7 +38,7 @@ This page provides information that may help you live in certain countries.
 > 🌐 Canada, U.S.   
 > 🔠 English, French
 
-* You can find a surcharge-free ATM!
+* Find surcharge-free ATMs in your area.
 
 ## Networking&Community 네트워킹, 커뮤니티
 
@@ -44,21 +46,22 @@ This page provides information that may help you live in certain countries.
 > 🌐 Worldwide 세계  
 > 🔠 Several Language 여러 언어
 
-* You can find various events and networking opportunities around the world and online.  
+* Discover events and networking opportunities both locally and online.  
 * 세계 곳곳에서 펼쳐지는 다양한 이벤트와 네트워킹 기회를 찾을 수 있어요.
 
 ### [Luma](https://lu.ma/discover)
 > 🌐 Worldwide 세계  
 > 🔠 Several Language 여러 언어
 
-* You can find various events and networking opportunities around the world and online.  
+* Browse a variety of in-person and virtual events around the world.  
 * 세계 곳곳에서 펼쳐지는 다양한 이벤트와 네트워킹 기회를 찾을 수 있어요.
 
 ### [Eventbrite](https://www.eventbrite.com/)
 > 🌐 Global  
 > 🔠 English
 
-* You can find various events and networking opportunities around the world and online. 
+* Explore global events and networking opportunities, both online and in-person.
+ 
 
 ### [투룸매거진](https://www.2room.co/)
 > 🌐 세계  
@@ -73,13 +76,13 @@ This page provides information that may help you live in certain countries.
 > 🌐 Worldwide  
 > 🔠 English
 
-* You can find public toilets near you. It also offers accessibility information about toilets.
+* Find nearby public restrooms, including accessibility information.
 
 ### [Groupon](https://www.groupon.com/)
 > 🌐 Canada, USA, UK, France, Germany, Italy, Spain, Poland, Nederland, Ireland, UAE, Belgium, Australia   
 > 🔠 Several languages
 
-* You can find some good deals and coupons for dining, activities, and experiences.
+* Discover deals and coupons for dining, activities, and local experiences.
 
 ### [워킹홀리데이 인포센터](https://whic.mofa.go.kr/whic/nation/info.jsp)
 > 🌐 세계  
