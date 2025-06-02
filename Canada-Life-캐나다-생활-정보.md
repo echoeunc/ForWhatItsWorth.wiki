@@ -8,7 +8,7 @@ Housing and volunteer lists are ordered alphabetically, and Gemini helps me to s
 
 ## Food&Grocery
 
-### [Foupon] (https://www.foupon.com/)
+### [Foupon](https://www.foupon.com/)
 > 📍 Canada  
 > 🔠 English
 
