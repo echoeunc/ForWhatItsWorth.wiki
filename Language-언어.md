@@ -1,7 +1,12 @@
 Frankly, most of the resource sites on this page are for learning English, except for YouGlish.  
-However, I titled this section "Language" because I plan to expand it to include other languages in the future.  
-사실 Youglish를 제외한 모든 사이트가 영어 학습 사이트입니다. 나중에 차차 다른 언어도 (공부하게 되면) 확장해 볼게요.  
-아, 참고로 이 페이지는 영어 공부용 사이트이기 때문에 모든 사이트가 영어 사이트지만 한국어 코멘트도 달아두었습니다.
+However, I titled this section "Language" because I plan to expand it to include other languages in the future(Someday..🙄).  
+사실 Youglish를 제외한 모든 사이트가 영어 학습 사이트입니다. 나중에 차차 다른 언어도 (공부하게 되면..🙄) 확장해 볼게요.  
+아, 참고로 이 페이지는 영어 공부용 사이트이기 때문에 모든 사이트가 영어 사이트지만 한국어 코멘트도 달아두었습니다.  
+
+---
+> **Category: [[Pronunciation 발음|#pronunciation-발음]] | [[ESL 영어|#esl-영어]] | [[IELTS|#ielts]]**
+---
+
 
 ## Pronunciation 발음
 ### [Youglish](https://youglish.com/)
