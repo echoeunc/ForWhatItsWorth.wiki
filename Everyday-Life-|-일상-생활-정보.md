@@ -1,10 +1,10 @@
-```
 This page offers information that may be helpful in your daily life.
 The subpages are organized by country, but if you'd prefer to view the content by category, 
 please refer to the list below the links.
 일상 생활에 도움이 될 수 있는 정보를 모았습니다. 
 하위 페이지는 주요 지역별(이라기엔 캐나다와 한국뿐..) 구분했는데요, 카테고리 별로 보고 싶은 경우 하위 페이지 링크 아래를 확인해 주세요.
-```
+
+---
 
 > ### [[Life on Earth 여러 나라 생활 정보]]
 
@@ -12,10 +12,9 @@ please refer to the list below the links.
 
 > ### [[한국 생활 정보 Korea Life]]
 
-***
-
-> [!NOTE]
-> Category: [[Arts&Culture|#artsculture]] | [[Food&Grocery|#foodgrocery]] | [[Finance|#finance]] | [[Housing|#housing]] | [[Life&Experience|#lifeexperience]] | [[Networking&Community|#networkingcommunity]] | [[Volunteer|#volunteer]]
+---
+> **Category: [[Arts&Culture|#artsculture]] | [[Food&Grocery|#foodgrocery]] | [[Finance|#finance]] | [[Housing|#housing]] | [[Life&Experience|#lifeexperience]] | [[Networking&Community|#networkingcommunity]] | [[Volunteer|#volunteer]]**
+---
 
 > #### Arts&Culture
 * 🌐 [Google Arts&Culture](https://github.com/echoeunc/ForWhatItsWorth/wiki/Life-on-Earth-%EC%97%AC%EB%9F%AC-%EB%82%98%EB%9D%BC-%EC%83%9D%ED%99%9C-%EC%A0%95%EB%B3%B4#google-artsculture)
