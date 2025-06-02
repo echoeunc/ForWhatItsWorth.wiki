@@ -2,7 +2,7 @@ This page provides helpful information for living in various countries.
 몇몇 나라 생활에 도움이 될 수 있는 생활 정보 페이지입니다.
 
 ---
-> **Category: [[Arts&Culture|#artsculture]] | [[Food&Grocery|#foodgrocery]] | [[Finance|#finance]] | [[Networking&Community|#networkingcommunity-네트워킹-커뮤니티]] | [[Life&Experience|#lifeexperience]]**
+> **Category: [Arts&Culture](#artsculture) |[[Food&Grocery](#foodgrocery) | [Finance](#finance) | [Networking&Community](#networkingcommunity-네트워킹-커뮤니티) | [Life&Experience](#lifeexperience)**
 ---
 
 ## Arts&Culture
