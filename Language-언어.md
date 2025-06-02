@@ -4,7 +4,7 @@ However, I titled this section "Language" because I plan to expand it to include
 아, 참고로 이 페이지는 영어 공부용 사이트이기 때문에 모든 사이트가 영어 사이트지만 한국어 코멘트도 달아두었습니다.  
 
 ---
-> **Category: [[Pronunciation 발음|#pronunciation-발음]] | [[ESL 영어|#esl-영어]] | [[IELTS|#ielts]]**
+> **Category: [Pronunciation 발음](#pronunciation-발음) | [ESL 영어](#esl-영어) | [IELTS](#ielts)**
 ---
 
 
