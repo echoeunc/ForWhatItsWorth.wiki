@@ -1,5 +1,5 @@
-This page provides information that may help you live in Canada, usually in Vancouver.  
-Housing and volunteer lists are ordered alphabetically, and Gemini helps me to summarize the traits of each site.  
+This page includes helpful resources for living in Canada, especially in the Vancouver area.  
+Housing and volunteer lists are ordered alphabetically. Gemini was used to help summarize the key features of each site.    
 캐나다, 주로 밴쿠버 생활에 도움이 될 수 있는 생활 정보 페이지입니다.  
 
 ---
@@ -12,7 +12,7 @@ Housing and volunteer lists are ordered alphabetically, and Gemini helps me to s
 > 📍 Canada  
 > 🔠 English
 
-* They offer a deal or coupon for restaurants, especially fast-food restaurants.
+* This app provides deals and coupons for restaurants, especially fast food chains.
 
 ## Housing
 
@@ -20,22 +20,22 @@ Housing and volunteer lists are ordered alphabetically, and Gemini helps me to s
 > 📍 Canada  
 > 🔠 English
 
-* You can check how accessible the location by foot, by car, by bike -- by searching your postal code or address.
+* You can check the walkability, transit, and bike access of a location using your postal code or address.
 
 ### [TRAC](https://tenants.bc.ca/)
 > 📍 British Columbia  
 > 🔠 English
 
-* TRAC(Tenants Resource & Advisory Centre) offers resources that can help you learn about tenants' rights and services that support tenants.
+* TRAC(The Tenants Resource & Advisory Centre) provides information on renters’ rights and support services.
 
 ### [Address Change](https://www.addresschange.gov.bc.ca/)
 > 📍 British Columbia  
 > 🔠 English
 
-* When you move, you can update your address for ICBC and MSP at one go.
+* You can update your address for ICBC and MSP all in one place when you move.
 
 ### House Search sites
-> 📍 Canada(Some of the list offer other countries or regions, but links are to Vancouver, you can change it in the page.)   
+> 📍 Canada(Some platforms support other countries or regions, but the provided links direct to Vancouver. You can change the location on each site.)   
 > 🔠 English +  
 
 * [Craigslist](https://vancouver.craigslist.org/search/apa#search=2~gallery~0):  
@@ -51,7 +51,7 @@ It allows users to easily search for apartments for rent across Canada and the U
 * [REALTOR.ca](https://www.realtor.ca/):  
 It's a national real estate platform in Canada. It provides a search function for both residential and commercial listings from trusted REALTORS®.
 * [Rentals.ca](https://rentals.ca/):  
-Rentals.ca offers a wide variety of rental options across Canada, and includes listings for rooms for rent and short-term rentals.
+Rentals.ca offers a wide variety of rental options across Canada and includes listings for rooms for rent and short-term rentals.
 * [RentFaster](https://www.rentfaster.ca/bc/vancouver/):  
 It offers a variety of property types. Key features include advanced search filters (community, bedrooms, bathrooms, price), a map view for listings, and a "Proximity Tab" to find rentals near landmarks like schools and hospitals.
 * [RentItFurnished](https://rentitfurnished.com/vancouver/listings):  
@@ -93,23 +93,24 @@ It is a digital marketplace for renters and property managers, offering a compre
 ### [SUCCESS BCNSP](https://www.successbcnsp.com/events)
 > 📍 British Columbia  
 > 🔠 English
-* The events list provided by SUCCESS BSNSP, the NGO that supports BC newcomers. They provide various useful events, including a well-managed English conversation group.
+* This is the event page of SUCCESS BCNSP, an NGO that supports newcomers to British Columbia.  
+They host a variety of helpful events, including a well-organized English conversation group.
 
 ### [New to BC](https://newtobc.ca/)
 > 📍 British Columbia   
 > 🔠 English 
 
-* They provide resources and programs that help newcomers in British Columbia.
+* This site offers resources and programs to help newcomers settle in British Columbia.
 
 ### [Vancouver Community&cultural Centres](https://anc.ca.apm.activecommunities.com/vancouver/activity/search?onlineSiteId=0&activity_select_param=2&viewMode=list)
 > 📍 Vancouver  
 > 🔠 English
-* You can find activities, classes that are offered by community centres in Vancouver.
+* You can find classes and activities offered at community centres throughout Vancouver.
 
 ### [Vancouver.ca Parks, Gardens, Beaches](https://vancouver.ca/parks-recreation-culture/parks-gardens-and-beaches.aspx)
 > 📍 Vancouver  
 > 🔠 English
-* You can find the information about parks, gardens, and beaches in Vancouver, including where allowed to drink alcohol.
+* This page provides information about parks, gardens, and beaches in Vancouver, including areas where alcohol consumption is permitted.
 
 ### [CBM Press](https://cbmpress.com/bbs/board.php?bo_table=vnews)
 > 📍 벤쿠버, 캘거리, 토론토  
