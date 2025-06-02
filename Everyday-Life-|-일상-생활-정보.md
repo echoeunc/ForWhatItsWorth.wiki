@@ -1,8 +1,9 @@
-This page offers information that may be helpful in your daily life.
-The subpages are organized by country, but if you'd prefer to view the content by category, 
-please refer to the list below the links.
-일상 생활에 도움이 될 수 있는 정보를 모았습니다. 
-하위 페이지는 주요 지역별(이라기엔 캐나다와 한국뿐..) 구분했는데요, 카테고리 별로 보고 싶은 경우 하위 페이지 링크 아래를 확인해 주세요.
+This page offers information that may be helpful in your day-to-day life.  
+The subpages are organized by country (mainly Canada and Korea),  
+but if you’d prefer to browse by category, please refer to the list below the links.  
+일상 생활에 도움이 될 수 있는 정보를 모았습니다.  
+하위 페이지는 주요 지역별(이라기엔 캐나다와 한국뿐..) 구분했는데요,  
+카테고리 별로 보고 싶은 경우 하위 페이지 링크 아래를 확인해 주세요.
 
 ---
 
