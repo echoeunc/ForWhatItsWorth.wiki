@@ -76,6 +76,12 @@ This page provides information that may help you live in certain countries.
 
 * You can find public toilets near you. It also offers accessibility information about toilets.
 
+### [Groupon](https://www.groupon.com/)
+> 🌐 Canada, USA, UK, France, Germany, Italy, Spain, Poland, Nederland, Ireland, UAE, Belgium, Australia   
+> 🔠 Several languages
+
+* You can find some good deals and coupons for dining, activities, and experiences.
+
 ### [워킹홀리데이 인포센터](https://whic.mofa.go.kr/whic/nation/info.jsp)
 > 🌐 세계  
 > 🔠 한국어
