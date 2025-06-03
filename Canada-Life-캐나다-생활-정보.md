@@ -1,5 +1,5 @@
 This page includes helpful resources for living in Canada, especially in the Vancouver area.  
-Housing and volunteer lists are ordered alphabetically. Gemini was used to help summarize the key features of each site.    
+Housing and volunteer lists are ordered alphabetically. Gemini was used to help summarize the key features of each site in the Housing and Volunteer sections.    
 캐나다, 주로 밴쿠버 생활에 도움이 될 수 있는 생활 정보 페이지입니다.  
 
 ---
