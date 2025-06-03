@@ -8,6 +8,6 @@ I really like and often use these sites, but on this page, I’d like to introdu
 
 > ### [[Language 언어]]
 
-> ### [[IT]]
+> ### [[IT Education IT 교육]]
 
 > ### [[통계&금융]]
