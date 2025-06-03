@@ -1,5 +1,5 @@
 ### Welcome to the `For What It's Worth wiki`!
-This is a space where an information hoarder collects(maybe) useful stuff — websites, resources, links, or whatever—based on my own logic.
+This is a space where an information hoarder collects (maybe) useful stuff — websites, resources, links, or whatever—based on my own logic.
 I've gathered these over time—through searching, while working, or from recommendations. Honestly, I can't remember where or how I got most of them.
 If you were one of the kind people who shared something with me, thank you sincerely. 🙇🏻
 (And if you'd like credit, just let me know—I’ll gladly give you a shout-out!)
