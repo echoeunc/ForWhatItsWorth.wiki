@@ -66,7 +66,7 @@ Some are ones I’ve used, while others were recommended to me, and I’ve just 
 > 🔠 English / 한국어
 
 - This project was created with the mission of giving everyone an equal chance to succeed in tech. It encourages companies to implement diversity and inclusion solutions, offering recommendations, case studies, and research.
-- IT 업게에서 모두가 성공을 위한 기회를 공정하게 받도록 하는 미션 하에 만들어진 프로젝트 인클루드는 다양성과 포용 정책을 실행하도록 기업에 촉구하며 이를 위한 제언과 리서치 등을 제공합니다. 원문은 영문이나, 2021년 테크페미 <프로젝트 인클루드> 번역 팀에서 한국어 버전 사이트를 만들었어요. 한국어 제목을 선택하시면 한국어 페이지로 이동합니다.
+- IT 업계에서 모두가 성공을 위한 기회를 공정하게 받도록 하는 미션 하에 만들어진 프로젝트 인클루드는 다양성과 포용 정책을 실행하도록 기업에 촉구하며 이를 위한 제언과 리서치 등을 제공합니다. 원문은 영문이나, 2021년 테크페미 <프로젝트 인클루드> 번역 팀에서 한국어 버전 사이트를 만들었어요. 한국어 제목을 선택하시면 한국어 페이지로 이동합니다.
 
 ### [Contract for the Web](https://contractfortheweb.org/)
 > 🏷️ Web Safety  
