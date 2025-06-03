@@ -94,7 +94,7 @@
       </summary>
     </details>
   </ul>
-<h2><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Resources&Tools-%EB%8F%84%EC%9B%80%EC%9D%B4-%EB%90%A0%EB%A7%8C%ED%95%9C-%EB%8F%84%EA%B5%AC%EB%93%A4">Resource&Tools 도움이 될만한 도구들</a></h2>
+<h2><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Resources&Tools-%EB%8F%84%EC%9B%80%EC%9D%B4-%EB%90%A0%EB%A7%8C%ED%95%9C-%EB%8F%84%EA%B5%AC%EB%93%A4">Resource&Tools 도움될만한 도구들</a></h2>
   <ul>
     <li><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Resources&Tools-%EB%8F%84%EC%9B%80%EC%9D%B4-%EB%90%A0%EB%A7%8C%ED%95%9C-%EB%8F%84%EA%B5%AC%EB%93%A4#resources-%EB%A6%AC%EC%86%8C%EC%8A%A4">Resources 리소스</a></li>
     <li><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Resources&Tools-%EB%8F%84%EC%9B%80%EC%9D%B4-%EB%90%A0%EB%A7%8C%ED%95%9C-%EB%8F%84%EA%B5%AC%EB%93%A4#tools-%EB%8F%84%EA%B5%AC">Tools 도구</a></li>
