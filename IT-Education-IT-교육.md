@@ -6,8 +6,29 @@ IT 직무 관련한 좋은 리소스나 교육 자료가 온라인 상에는 참
 하지만 제가 그 코스를 다 들었다는 뜻은 아니에요...🙄
 
 ---
-> **Category: [Programming 개발]() | [AI/ML]() | [ETC 기타]()**
+> **Category: [General IT/IT 전반](#general-it--it-전반) | [Programming 개발](#programming-개발) | [AI/ML](#aiml)**
 ---
+
+## General IT / IT 전반
+
+### [Google Skill Shop](https://skillshop.exceedlms.com/student/catalog/browse)
+> 🏷️ IT-related fields IT 관련 영역  
+> 🔠 Multiple language 여러 언어
+
+* You can learn how to use various Google tools and earn certifications. 
+* 구글 이용과 관련된 스킬을 배우고 관련 인증을 취득할 수 있습니다.
+
+### [더 북](https://thebook.io/)
+> 🏷️ IT 전반  
+> 🔠 한국어
+
+* 길벗에서 제공하는 IT 도서 열람 서비스. IT 관련 서적의 일부 또는 전부를 볼 수 있습니다. 
+
+### [부스트코스](https://www.boostcourse.org/opencourse)
+> 🏷️ IT 전반  
+> 🔠 한국어
+
+* IT 관련 전반적인 내용에 대한 무료 강의를 제공하는 서비스입니다. 주로 개발, AI에 초점이 맞춰져 있긴 합니다.
 
 ## Programming 개발
 ### [Stanford Engineering Everywhere](https://see.stanford.edu/)
@@ -35,11 +56,6 @@ IT 직무 관련한 좋은 리소스나 교육 자료가 온라인 상에는 참
 
 * 생활코딩의 프로그래밍 강의를 연결성 중심으로 정리한 사이트입니다. 각 영역을 클릭/터치하면 생활코딩 사이트의 해당 강의 페이지로 이동합니다.
 
-### [부스트코스](https://www.boostcourse.org/opencourse)
-> 🏷️ 개발 전반, AI  
-> 🔠 한국어
-
-* IT 관련 전반적인 내용에 대한 무료 강의를 제공하는 서비스입니다. 주로 개발, AI에 초점이 맞춰져 있어 이 카테고리로 넣었습니다.
 
 ### [웹 프로그래밍 튜토리얼](https://poiemaweb.com/)
 > 🏷️ 웹 개발  
@@ -70,29 +86,14 @@ You can also explore other courses on the same platform.
 
 * An introductory ML course from Caltech. Clicking the lecture link takes you to the YouTube video lectures.
 
-### [서울대학교 모두를 위한 AI](https://tv.naver.com/aiis)
-> 🏷️ AI  
-> 🔠 한국어
-
-* 서울대학교의 모두를 위한 AI 강의를 모아둔 페이지입니다. AI 기본 개념부터 차례로 익히기 좋은 강의입니다.
-
-## ETC 기타
-
-### [Google Skill Shop](https://skillshop.exceedlms.com/student/catalog/browse)
-> 🏷️ IT-related fields IT 관련 영역  
-> 🔠 Multiple language 여러 언어
-
-* You can learn how to use various Google tools and earn certifications. 
-* 구글 이용과 관련된 스킬을 배우고 관련 인증을 취득할 수 있습니다.
-
-### [더 북](https://thebook.io/)
-> 🏷️ IT 전반  
-> 🔠 한국어
-
-* 길벗에서 제공하는 IT 도서 열람 서비스. IT 관련 서적의 일부 또는 전부를 볼 수 있습니다. 
-
 ### [World Quant University](https://www.wqu.edu/)
 > 🏷️ Financial Engineering, AI, Data  
 > 🔠 English
 
 * This is a free online course and labs. There is a Master of Science degree in Finance Engineering, as well as an AI lab and a Data Science lab. 
+
+### [서울대학교 모두를 위한 AI](https://tv.naver.com/aiis)
+> 🏷️ AI  
+> 🔠 한국어
+
+* 서울대학교의 모두를 위한 AI 강의를 모아둔 페이지입니다. AI 기본 개념부터 차례로 익히기 좋은 강의입니다.
