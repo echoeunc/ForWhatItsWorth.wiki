@@ -11,20 +11,20 @@ Most of the networking sites overlap with those listed in [Life on Earth](https:
 * You can search for mentors who work in your field or at companies you're interested in. The platform lets you filter by name, role, and company.
 
 ### [WIMDI](https://wimdi.com/)
-> 📍 Global(Networking in Vancouver)
+> 📍 Worldwide?(Networking in Vancouver)  
 > 🔠 English
 
 * If you're a woman in a male-dominated industry, you can access career coaching, resources, and networking opportunities.  
 Most events seem to be held in Vancouver. 
 
 ### [ProductBC](https://productbc.ca/)
-> 📍 British Columbia
+> 📍 British Columbia  
 > 🔠 English
 
 * If you're a product manager, you can find mentorship, career resources, and networking opportunities. 
 
 ### [MeetUp](https://www.meetup.com/)
-> 📍 Global 세계
+> 📍 Worldwide 세계  
 > 🔠 Several Language 여러 언어
 
 * You can find a wide range of events and networking opportunities worldwide, both in-person and online.
@@ -32,7 +32,7 @@ Most events seem to be held in Vancouver.
 * 세계 곳곳에서 펼쳐지는 다양한 이벤트와 네트워킹 기회를 찾을 수 있어요.
 
 ### [Luma](https://lu.ma/discover)
-> 📍 Global 세계
+> 📍 Worldwide 세계  
 > 🔠 Several Language 여러 언어
 
 * You can discover a wide variety of events and networking opportunities worldwide and online.  
@@ -41,7 +41,7 @@ Most events seem to be held in Vancouver.
 * 세계 곳곳에서 펼쳐지는 다양한 이벤트와 네트워킹 기회를 찾을 수 있어요.
 
 ### [Eventbrite](https://www.eventbrite.com/)
-> 📍 Global
+> 📍 Worldwide  
 > 🔠 English
 
 * You can find a wide range of global events and networking opportunities, both online and in person.
