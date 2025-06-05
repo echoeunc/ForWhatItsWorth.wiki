@@ -20,6 +20,13 @@ This section includes websites that can support your job search and career devel
 * Provides tools to refine your resume and cover letter.
 * Also includes helpful writing guides and templates.
 
+### [Cake](https://www.cake.me/)
+> 🏷️ All  
+> 🔠 English 
+
+* Provides tools to create your resume and portfolio.
+* Also includes helpful resources.
+
 ## Career Resources
 ### [Career cruising](https://www2.careercruising.com/main)
 > 🏷️ All  
