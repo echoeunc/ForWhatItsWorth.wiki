@@ -94,9 +94,35 @@
       </summary>
     </details>
   </ul>
-<h2><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Resources&Tools-%EB%8F%84%EC%9B%80%EC%9D%B4-%EB%90%A0%EB%A7%8C%ED%95%9C-%EB%8F%84%EA%B5%AC%EB%93%A4">Resource&Tools 도움될만한 도구들</a></h2>
+<h2><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Resources&Tools-%EB%A6%AC%EC%86%8C%EC%8A%A4">Resources&Tools 리소스</a></h2>
   <ul>
-    <li><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Resources&Tools-%EB%8F%84%EC%9B%80%EC%9D%B4-%EB%90%A0%EB%A7%8C%ED%95%9C-%EB%8F%84%EA%B5%AC%EB%93%A4#resources-%EB%A6%AC%EC%86%8C%EC%8A%A4">Resources 리소스</a></li>
+    <details>
+      <summary>
+        <a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/News%26Newsletter-%EB%89%B4%EC%8A%A4%EC%99%80-%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0">News&Newsletter 뉴스와 뉴스레터</a>
+      </summary>
+      <ul>
+        <li><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/News%26Newsletter-%EB%89%B4%EC%8A%A4%EC%99%80-%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0#ittech">IT&Tech</a></li>
+    <li><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/News%26Newsletter-%EB%89%B4%EC%8A%A4%EC%99%80-%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0#business-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4">Business& 비즈니스+</a></li>
+    <li><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/News%26Newsletter-%EB%89%B4%EC%8A%A4%EC%99%80-%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0#ai-ethics">AI Ethics</a></li>
+     </ul>
+    </details>
+  </ul>
+  <ul>
+    <details>
+      <summary>
+        <a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Statistics%26Data-resources-%EB%8D%B0%EC%9D%B4%ED%84%B0%26%ED%86%B5%EA%B3%84-%EB%A6%AC%EC%86%8C%EC%8A%A4">Statistics&Data resources 데이터&통계 리소스</a>
+      </summary>
+    </details>
+  </ul>
+  <ul>
+    <details>
+      <summary>
+        <a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Resources&Tools-%EB%8F%84%EC%9B%80%EC%9D%B4-%EB%90%A0%EB%A7%8C%ED%95%9C-%EB%8F%84%EA%B5%AC%EB%93%A4">Resource&Tools 도움될만한 도구들</a>
+      </summary>
+      <ul>
+        <li><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Resources&Tools-%EB%8F%84%EC%9B%80%EC%9D%B4-%EB%90%A0%EB%A7%8C%ED%95%9C-%EB%8F%84%EA%B5%AC%EB%93%A4#resources-%EB%A6%AC%EC%86%8C%EC%8A%A4">Resources 리소스</a></li>
     <li><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Resources&Tools-%EB%8F%84%EC%9B%80%EC%9D%B4-%EB%90%A0%EB%A7%8C%ED%95%9C-%EB%8F%84%EA%B5%AC%EB%93%A4#tools-%EB%8F%84%EA%B5%AC">Tools 도구</a></li>
     <li><a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Resources&Tools-%EB%8F%84%EC%9B%80%EC%9D%B4-%EB%90%A0%EB%A7%8C%ED%95%9C-%EB%8F%84%EA%B5%AC%EB%93%A4#references-to-read-%EC%9D%BD%EC%96%B4%EB%B3%BC%EB%A7%8C%ED%95%9C-%EC%9E%90%EB%A3%8C%EB%93%A4">References to read 읽어볼만한 자료들</a></li>
+     </ul>
+    </details>
   </ul>
