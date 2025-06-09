@@ -110,7 +110,7 @@
   <ul>
     <details>
       <summary>
-        <a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Statistics%26Data-resources-%EB%8D%B0%EC%9D%B4%ED%84%B0%26%ED%86%B5%EA%B3%84-%EB%A6%AC%EC%86%8C%EC%8A%A4">Statistics&Data resources 데이터&통계 리소스</a>
+        <a href="https://github.com/echoeunc/ForWhatItsWorth/wiki/Statistics%26Data-resources-%EB%8D%B0%EC%9D%B4%ED%84%B0%26%ED%86%B5%EA%B3%84-%EB%A6%AC%EC%86%8C%EC%8A%A4">Statistics&Data resources 데이터&통계</a>
       </summary>
     </details>
   </ul>
