@@ -3,7 +3,7 @@ Housing and volunteer lists are ordered alphabetically. Gemini was used to help 
 캐나다, 주로 밴쿠버 생활에 도움이 될 수 있는 생활 정보 페이지입니다.  
 
 ---
-> **Category: [Food&Grocery](#foodgrocery) | [Housing](#housing) | [Volunteer](#volunteer) | [Life&Experience](#lifeexperience)**
+> **Category: [Food&Grocery](#foodgrocery) | [Housing](#housing) | [Volunteer](#volunteer) | [Life&Experience](#lifeexperience) | [Camping](#camping)**
 ---
 
 ## Food&Grocery
@@ -116,3 +116,32 @@ They host a variety of helpful events, including a well-organized English conver
 > 📍 벤쿠버, 캘거리, 토론토  
 > 🔠 한국어
 * 벤쿠버, 캘거리, 토론토 소식을 전해주는 한국어 매거진. 주요 행사나 세금, 비자 등 생활 정보 등 다양한 뉴스를 볼 수 있어요.
+
+## Camping
+### [Parks Canada](https://parks.canada.ca/)
+> 📍 Canada  
+> 🔠 English, French
+
+* You can find any resources about camping, hiking, or visiting national parks and historic sites in Canada here.
+* For a reservation, you can do it [here](https://reservation.pc.gc.ca/).
+* They also provide an [App](https://parks.canada.ca/voyage-travel/app?_ga=2.268086538.566309474.1680612779-37570167.1643216411).
+* You can find camping education programs offered by Parks Canada [here](https://parks.canada.ca/voyage-travel/promotion/vancouver/initiation-camping-learn-to-camp).
+
+### [Adventure Smart Trip Plan](https://plan.adventuresmart.ca/)
+> 📍 Canada  
+> 🔠 English, French
+
+* You can easily plan your trip on this site. They offer some resources as well.
+* Check their [origin website](https://www.adventuresmart.ca/), too.
+
+### [Weather Information](https://weather.gc.ca/)
+> 📍 Canada  
+> 🔠 English, French
+
+* Checking the site's weather in advance.
+
+### [Drive BC](https://www.drivebc.ca/)
+> 📍 British Columbia  
+> 🔠 English, French
+
+* You can check the road conditions and situation through this site.
