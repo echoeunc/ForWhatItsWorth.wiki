@@ -15,13 +15,19 @@ Most of the networking sites overlap with those listed in [Life on Earth](https:
 > 🔠 English
 
 * If you're a woman in a male-dominated industry, you can access career coaching, resources, and networking opportunities.  
-Most events seem to be held in Vancouver. 
+Most events are held in Vancouver. 
 
 ### [ProductBC](https://productbc.ca/)
 > 📍 British Columbia  
 > 🔠 English
 
 * If you're a product manager, you can find mentorship, career resources, and networking opportunities. 
+
+### [PMHive](https://www.pmhive.ca/)
+> 📍 British Columbia  
+> 🔠 English
+
+* If you're a product manager, you can find good networking opportunities here. 
 
 ### [MeetUp](https://www.meetup.com/)
 > 📍 Worldwide 세계  
